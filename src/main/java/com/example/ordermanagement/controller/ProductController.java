@@ -34,5 +34,4 @@ public class ProductController {
                                  @RequestBody Product product) {
         return service.updateProduct(id, product);
     }
-
 }

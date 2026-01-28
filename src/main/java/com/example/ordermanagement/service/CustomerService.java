@@ -32,7 +32,6 @@ public class CustomerService {
         existing.setName(updatedCustomer.getName());
         existing.setEmail(updatedCustomer.getEmail());
         existing.setPhone(updatedCustomer.getPhone());
-
         return repo.save(existing);
     }
 }
